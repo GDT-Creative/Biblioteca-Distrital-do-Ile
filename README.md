@@ -69,4 +69,4 @@ Ao iniciar, o sistema carrega automaticamente 3 livros e 2 utilizadores de exemp
 
 ## Autor
 
-Trabalho de Campo — Licenciatura em Engenharia Informática — UnISCED
+Gildo Domingos Leandro – 71260088 — Licenciatura em Engenharia Informática — UnISCED
