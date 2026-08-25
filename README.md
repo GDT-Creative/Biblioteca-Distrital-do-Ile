@@ -1,6 +1,6 @@
 # Sistema de Gestão de Biblioteca Distrital do Ile
 
-Sistema em consola desenvolvido em **Java**, para a disciplina de *Introdução a Algoritmos e Programação* (UnISCED), que permite à Biblioteca Municipal gerir o seu inventário de livros e o histórico de empréstimos aos utilizadores.
+Sistema em consola desenvolvido em **Java**, para a disciplina de *Introdução a Algoritmos e Programação* (UnISCED), que permite à Biblioteca Distrital gerir o seu inventário de livros e o histórico de empréstimos aos utilizadores.
 
 ## Funcionalidades
 
